@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Body Guild</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: radial-gradient(circle at top, #1f2a1f, #0f140f);
+      color: #f5f1e6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: rgba(30, 25, 15, 0.9);
+      padding: 30px;
+      border-radius: 16px;
+      width: 500px;
+      box-shadow: 0 0 40px rgba(0,0,0,0.6);
+      text-align: center;
+    }
+
+    h1 {
+      color: #c9a84f;
+    }
+
+    button {
+      background: #2f5e3f;
+      color: white;
+      border: none;
+      padding: 12px 16px;
+      margin: 10px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #3f7a55;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Iron Hall</h1>
+  <p id="question">“Bro… my biceps don’t grow no matter what.”</p>
+
+  <div id="choices">
+    <button onclick="choose(0)">Train biceps every day</button>
+    <button onclick="choose(1)">Progressive overload + rest</button>
+  </div>
+
+  <div id="result"></div>
+</div>
+
+<script>
+  function choose(choice) {
+    const result = document.getElementById("result");
+
+    if (choice === 1) {
+      result.innerHTML = "🔥 MYTH SHATTERED: Growth needs stress + recovery.";
+    } else {
+      result.innerHTML = "💀 You destroyed your elbows. Try again.";
+    }
+  }
+</script>
+
+</body>
+</html>
